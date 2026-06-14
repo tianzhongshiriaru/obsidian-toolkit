@@ -1,0 +1,10 @@
+{
+  "id": "clean-note-toolkit",
+  "name": "Clean Note Toolkit",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Export notes to clean HTML, lint frontmatter, and summarize checklist progress.",
+  "author": "Maker Label Studio",
+  "authorUrl": "https://maker-label-studio.vercel.app",
+  "isDesktopOnly": false
+}
